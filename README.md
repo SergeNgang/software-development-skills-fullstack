@@ -4,7 +4,7 @@ Full-stack course repository for LUT University Software Development Skills(Full
 
 - **Student:** Ngang Serge Ndonku
 - **Final Project:** SpendWise App : A Personal Expense & Budget Tracker
-- **Demo Video:** [Watch SpendWise Running](LINK_HERE)
+- **Demo Video:** [Watch SpendWise Running](https://drive.google.com/file/d/1SYpYqLxl-j7Px7HjHtNeJv_4SxZLllKQ/view?usp=sharing)
 
 ---
 
@@ -13,7 +13,6 @@ Full-stack course repository for LUT University Software Development Skills(Full
 - **`Coursework/`** : Contains my completed weekly modules (`01-NodeJS`, `02-Express`, `03-MongoDB`, `04-React`, `05-MERN-Stack`)
 - **`Project/`** :Contains my  final MERN stack web application (**SpendWise App**)
 - **`Docs/LearningDiary.docx`** : Contains my course learning diary
-- **`Docs/DemoVideo.md`** : Link to the SpendWise demo video
 
 ---
 
